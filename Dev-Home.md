@@ -18,6 +18,4 @@ Facultatif :
 3. Se placer dans avec la console dans le dossier Incipio
 4. Lancer le gestionnaire de dépendance
 
-```
-composer update
-```
+> composer update

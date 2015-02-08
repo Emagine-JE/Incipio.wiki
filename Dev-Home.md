@@ -18,4 +18,22 @@ Facultatif :
 3. Se placer dans avec la console dans le dossier Incipio
 4. Lancer le gestionnaire de dépendance
 
-> composer update
+     `composer update`
+
+5. lancer la création de la bdd
+
+     `php app\console doctrine:generate:database`
+
+6. lancer le génération de bdd
+
+     `php app\console doctrine:schema:create`
+
+7. lancer le remplisage de la bdd
+
+     `php app\console doctrine:fixtures:load`
+
+8.vous pouvez maintenant utiliser Incipio
+
+deux solutions s'offrent à vous : 
+* Aller sur localhost/Incipio/web/app_dev.php (pour être dans l'environnement de dev)
+* Utiliser un vhost qui pointe directement sur cette adresse 

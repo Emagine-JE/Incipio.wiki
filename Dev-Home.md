@@ -11,7 +11,7 @@ Facultatif :
 * Client SQL                     : [Heidisql](http://www.heidisql.com/)
 * Environnement de dev           : [SublimeText](http://www.sublimetext.com/3) ou [Eclipse avec plugin symfony](https://eclipse.org/home/index.php)
 
-### Instaler
+### Installation
 
 1. Forker le projet Emagine-JE/Incipio
 2. Télécharger en local le projet

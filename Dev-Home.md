@@ -14,11 +14,19 @@ Facultatif :
 ### Installation
 
 1. Forker le projet Emagine-JE/Incipio
-2. Télécharger en local le projet
+2. Télécharger en local le projet (via les client github:windows)
+
+     + -> clone ->Incipio
+
 3. Se placer dans avec la console dans le dossier Incipio
+
+     `cd c:\wampp\htdocs\incipio`
+
 4. Lancer le gestionnaire de dépendance
 
      `composer update`
+
+     composer va dans un premier temps installer les dépendances, puis vous demander des pré-configurations vous   pouvez appuyer sur entre pour tous normalement. Vous pourrez les modifier dans le fichier  app/confif/parameter.yml
 
 5. lancer la création de la bdd
 

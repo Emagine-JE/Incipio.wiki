@@ -1,10 +1,12 @@
-# **Incipio**
+## **Incipio**
+
+* [home](../Home)
+
 ***
+### Utilisation
 
-## Utilisation
+* [Manuel d'utilisation](../Utilisation)
 
-* 
+### Développeur
 
-## Devellopeur
-
-* [Instalation][Dev-Home]
+* [Installation](../Dev-Home)

@@ -30,7 +30,7 @@ Facultatif :
 
 5. lancer la création de la bdd
 
-     `php app\console doctrine:generate:database`
+     `php app\console doctrine:database:create`
 
 6. lancer le génération de bdd
 

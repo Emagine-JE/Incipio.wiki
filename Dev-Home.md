@@ -1,5 +1,7 @@
 # Documentation développeur
 
+* [Contribuer au projet -> Workflow & versioning](../wiki/Workflow-versioning)
+
 ### Logiciel requis 
 
 * Git                            : [Git](http://git-scm.com/)
@@ -45,3 +47,7 @@ Facultatif :
 deux solutions s'offrent à vous : 
 * Aller sur localhost/Incipio/web/app_dev.php (pour être dans l'environnement de dev)
 * Utiliser un vhost qui pointe directement sur cette adresse 
+
+## Étapes suivantes
+
+* [Contribuer au projet -> Workflow & versioning](../wiki/Workflow-versioning)

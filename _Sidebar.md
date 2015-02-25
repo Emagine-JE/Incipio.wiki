@@ -10,3 +10,4 @@
 ### Développeur
 
 * [Installation](../wiki/Dev-Home)
+* [Workflow & versioning](../wiki/Workflow-versioning)

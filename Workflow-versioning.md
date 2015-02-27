@@ -10,5 +10,7 @@
 
 ### Workflow classique
 
+![workflow](http://img15.hostingpics.net/pics/624764workflow.png)
+
 
 ### Workflow avancé

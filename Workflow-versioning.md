@@ -29,4 +29,4 @@
 3. vérifier les mises à jours : `git fetch upstream`
 4. effectuer les mises à jours : `git merge upstream/master`
 
-### Workflow avancé
+## Workflow avancé

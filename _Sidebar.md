@@ -3,7 +3,7 @@
 * [home](../wiki/Home)
 
 ***
-### Utilisation
+### Utilisateur
 
 * [Manuel d'utilisation](../wiki/Utilisation)
 

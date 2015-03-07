@@ -11,3 +11,4 @@
 
 * [Installation](../wiki/Dev-Home)
 * [Workflow & versioning](../wiki/Workflow-versioning)
+* [Symfony2](../wiki/Symfony)

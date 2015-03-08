@@ -1,6 +1,7 @@
 # Documentation développeur
 
 * [Contribuer au projet -> Workflow & versioning](../wiki/Workflow-versioning)
+* [Comprendre le Framework -> Symfony2](../wiki/symfony)
 
 ### Logiciel requis 
 

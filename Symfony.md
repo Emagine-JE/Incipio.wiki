@@ -6,7 +6,8 @@
 
 ## Tutoriels pour comprendre Symfony
 
-* http://openclassrooms.com/courses/developpez-votre-site-web-avec-le-framework-symfony2
+* [Les sites du zéro//tuto plutot coplet](http://openclassrooms.com/courses/developpez-votre-site-web-avec-le-framework-symfony2)
+* [Présentation rapide de tout ce qui est essentielle](http://jobeet.thuau.fr/sommaire)
 
 ## Formation
 

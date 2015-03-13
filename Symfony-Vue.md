@@ -18,7 +18,7 @@ Pour hériter du layout du Bundle chaque vue commence par cette ligne de code :
 
 `{% extends "----Bundle::layout.html.twig" %}`
 
-Les layouts du bundle eux commence par la ligne de code :-1: 
+Les layouts du bundle eux commence par la ligne de code :
 
 `{% extends "::layout.html.twig" %}`
 

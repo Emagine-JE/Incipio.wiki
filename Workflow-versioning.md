@@ -6,9 +6,13 @@
 
 * Git : http://www.grafikart.fr/tutoriels/divers/git-github-131
 
+* Github : http://www.grafikart.fr/tutoriels/divers/git-workflow-478
+
+## Logiciel pour gérer le versionning
+
 * Github:windows :  http://www.grafikart.fr/tutoriels/divers/github-windows-307
 
-* Github : http://www.grafikart.fr/tutoriels/divers/git-workflow-478
+* SourceTree : http://www.grafikart.fr/formations/git/source-tree
 
 ## Workflow classique
 

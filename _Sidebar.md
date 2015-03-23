@@ -5,7 +5,7 @@
 ***
 ### Utilisateur
 
-* [Manuel d'utilisation](../wiki/Utilisation)
+* [Manuel d'utilisation](../wiki/Manuel-d'utilisation)
 
 ### Développeur
 

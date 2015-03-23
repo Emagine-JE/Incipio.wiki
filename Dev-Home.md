@@ -2,6 +2,7 @@
 
 * [Contribuer au projet -> Workflow & versioning](../wiki/Workflow-versioning)
 * [Comprendre le Framework -> Symfony2](../wiki/symfony)
+* [Comprendre la structure du projet](../wiki/Structure-d'Incipio)
 
 ### Logiciel requis 
 

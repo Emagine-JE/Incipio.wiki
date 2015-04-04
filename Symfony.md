@@ -2,7 +2,8 @@
 
 ## Documentation
 
-* http://symfony.com/doc/current/index.html
+* [Présentation pour comprendre le framework](http://symfony.com/pdf/Symfony_quick_tour_2.6_fr.pdf)
+* [Documentation officielle](http://symfony.com/doc/current/index.html)
 
 ## Tutoriels pour comprendre Symfony
 

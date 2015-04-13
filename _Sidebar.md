@@ -16,4 +16,4 @@
 
 ### Formation
 
-* [Les vues - HTML5/CSS3 - bootstrap](https://github.com/Emagine-JE/Incipio/wiki/symfony-vue)
+* [HTML5/CSS3 - bootstrap](https://github.com/Emagine-JE/Incipio/wiki/symfony-vue)

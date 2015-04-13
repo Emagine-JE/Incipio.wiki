@@ -13,3 +13,7 @@
 * [Workflow & versioning](../wiki/Workflow-versioning)
 * [Symfony2](../wiki/Symfony)
 * [Structure d'Incipio](../wiki/Structure-d'Incipio)
+
+### Formation
+
+* [Les vues - HTML5/CSS3 - bootstrap](https://github.com/Emagine-JE/Incipio/wiki/symfony-vue)

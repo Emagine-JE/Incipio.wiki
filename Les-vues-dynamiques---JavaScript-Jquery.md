@@ -1,5 +1,7 @@
 # Réalisation des vues dynamiques
 
-## Le langage JavaScript
+#Formation
 
-## Le framework JQuery
+### Le langage JavaScript
+
+### Le framework JQuery

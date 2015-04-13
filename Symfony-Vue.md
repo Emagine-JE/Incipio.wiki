@@ -8,7 +8,7 @@
 
 ### les layouts
 
-Les layouts sont l'agencement et le plan de la disposition d'un ensemble de vue.
+Les layouts sont l'agencement et la structure d'un ensemble de vue.
 
 * Il y a par convention un layout général -> Incipio/app/resources/view/layout.twig.html.
 

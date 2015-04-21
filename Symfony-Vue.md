@@ -2,7 +2,7 @@
 
 ## Le moteur de template Twig
 
-* [documentation](http://twig.sensiolabs.org/doc/templates.html)
+* [documentation Twig](http://twig.sensiolabs.org/doc/templates.html)
 
 ## Convention du projet
 

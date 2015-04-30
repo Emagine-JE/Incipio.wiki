@@ -24,7 +24,7 @@ Facultatif :
 
 3. Se placer dans avec la console dans le dossier Incipio
 
-     `cd c:\wampp\htdocs\incipio`
+     `cd c:\xampp\htdocs\incipio`
 
 4. Lancer le gestionnaire de dépendance
 

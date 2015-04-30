@@ -6,6 +6,7 @@
 ### Utilisateur
 
 * [Manuel d'utilisation](../wiki/Manuel-d'utilisation)
+* [Configuration](https://github.com/Emagine-JE/Incipio/wiki/Configuration)
 
 ### Développeur
 
